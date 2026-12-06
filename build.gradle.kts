@@ -16,7 +16,6 @@ plugins {
     alias(libs.plugins.kotlin)
     alias(libs.plugins.intelliJPlatform)
     id("dev.meanmail.intellij-plugin-conventions") version "1.0.0"
-    id("dev.meanmail.resumable-download") version "1.0.0"
 }
 
 group = config("group")
