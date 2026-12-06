@@ -2,6 +2,8 @@
 
 ## Current State (v2026.1)
 
+The Gradle build uses public repositories, Java 21, and the standard IntelliJ Platform SDK download path.
+
 The plugin provides **21 inspections** for Python type annotation simplification and validation:
 
 ### Core Union Inspections

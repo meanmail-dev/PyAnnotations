@@ -1,9 +1,9 @@
 import org.jetbrains.intellij.platform.gradle.TestFrameworkType
+import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 fun config(name: String) = project.findProperty(name).toString()
 
 repositories {
-    mavenLocal()
     mavenCentral()
 
     intellijPlatform {
@@ -15,7 +15,15 @@ plugins {
     java
     alias(libs.plugins.kotlin)
     alias(libs.plugins.intelliJPlatform)
-    id("dev.meanmail.intellij-plugin-conventions") version "1.0.0"
+}
+
+java {
+    toolchain.languageVersion.set(JavaLanguageVersion.of(21))
+}
+
+kotlin {
+    jvmToolchain(21)
+    compilerOptions.jvmTarget.set(JvmTarget.JVM_21)
 }
 
 group = config("group")
